@@ -1,0 +1,66 @@
+html{
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+.cl_1{
+
+
+  width: 500px;
+  height: 200px;
+
+background-color: aliceblue;
+border: 2px solid black;
+
+border-right: 0px;
+border-left: 0px;
+border-bottom: 0px;
+
+
+}
+
+.cl_2{
+
+  font-size: 25px;
+
+  font-family: 'Courier New', Courier, monospace;
+
+  font-weight: bold;
+
+  margin-left: 20px;
+  margin-bottom: 0px;
+
+
+}
+
+.cl_3{
+
+  margin-left: 20px;
+  margin-top: 0px;
+  color: gray;
+
+}
+
+.cl_4{
+
+  position: relative
+  ;
+
+    width: 70px;
+    height: 30px;
+    text-align: center;
+    background-color: greenyellow;
+    color: green;
+    border-radius: 40%;
+  left: 410px;
+  top: 0px;
+
+
+}
+
