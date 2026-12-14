@@ -12,17 +12,24 @@ html{
 .cl_1{
 
 
-  width: 500px;
-  height: 200px;
+  width: 600px;
+  height: 300px;
 
 background-color: aliceblue;
-border: 2px solid black;
+border: 5px solid rgb(18, 230, 11);
 
+ border-radius: 9%;
 border-right: 0px;
 border-left: 0px;
 border-bottom: 0px;
 
 
+}
+
+.cl_1.offline{
+/*  made with github copilot*/
+
+  border-color: red;
 }
 
 .cl_2{
@@ -59,8 +66,61 @@ border-bottom: 0px;
     color: green;
     border-radius: 40%;
   left: 410px;
-  top: 0px;
+  top: -65px;
+
+
+}
+.cl_4.offline{
+
+
+    position: relative
+  ;
+
+    width: 70px;
+    height: 30px;
+    text-align: center;
+    background-color: rgba(252, 11, 2, 0.329);
+    color: rgb(248, 3, 3);
+    border-radius: 40%;
+  left: 410px;
+  top: -65px;
+
+}
+
+
+
+.cl_5{
+
+
+background-color: rgba(243, 247, 2, 0.486);
+width: 150px;
+height: 30px;
+color: rgb(233, 101, 13);
 
 
 }
 
+.cl_5hide{
+
+  display: none;
+
+}
+
+
+.cl6{
+
+display: block;
+background-color: aliceblue;
+width: 300px;
+height: 50px;
+color: black;
+border: 1px dotted black;
+margin-bottom: 0px;
+}
+
+.cl6hide{
+
+
+  display: none;
+
+}
