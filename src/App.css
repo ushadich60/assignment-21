@@ -9,6 +9,72 @@ html{
 }
 
 
+:root{
+
+  --w1:120px;
+  --h1:50px ;
+
+
+}
+
+.Cl_inf1{
+
+  width: var(--w1);
+  height: var(--h1);
+
+border-radius: 15%;
+box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.425);
+
+background-color: aliceblue;
+
+  font-weight: bold;
+
+
+}
+
+.Cl_inf1:hover{
+
+  background-color: rgb(204, 224, 241);
+cursor: pointer;
+
+}
+
+.Cl_inf2{
+
+background-color: blue;
+color: white;
+width: var(--w1);
+height: var(--h1);
+font-size: 1.2rem;
+box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.425);
+border-radius: 15%;
+}
+.Cl_inf2:hover{
+
+  background-color: rgb(3, 3, 168);
+cursor: pointer;
+
+
+}
+
+.CL_inf3{
+border-radius: 15%;
+box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.425);
+width: var(--w1);
+height: var(--h1);
+color: cornflowerblue;
+font-size: 1.2rem;
+
+background-color: aliceblue;
+}
+
+.CL_inf3:hover{
+
+  cursor: pointer;
+
+  background-color:  rgb(204, 224, 241);
+}
+
 .cl_1{
 
 
@@ -62,9 +128,10 @@ border-bottom: 0px;
     width: 70px;
     height: 30px;
     text-align: center;
-    background-color: greenyellow;
-    color: green;
+    background-color: rgb(214, 255, 153);
+    color: rgb(0, 179, 0);
     border-radius: 40%;
+    font-weight: bold;
   left: 410px;
   top: -65px;
 

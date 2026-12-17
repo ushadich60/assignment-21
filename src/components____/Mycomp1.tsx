@@ -1,4 +1,3 @@
-// dasfasf mobarmeg daaif
 
 import { useState } from "react"
 import "./../App.css"
@@ -14,7 +13,7 @@ type propstype ={
 
 function Mycomp1(propsat:propstype){
 
- let [mystatuuu,setstatus] =useState("•online");
+ let [mystatuuu,setstatus] =useState("•Online");
 
     let[likes,setlikes]=useState(0);
 let[bioshow,setshow]=useState("cl6");
@@ -34,21 +33,21 @@ return<>
 <p className={`${bioshow ==="cl6" ? "cl6" : "cl6hide"}`}>{propsat.n3bio}</p>
  <p className={`cl_4${mystatuuu==="o Offline" ? " offline" : "" }`}>{mystatuuu}</p>
  <p>
-<button onClick={()=>{
+<button className="Cl_inf1"  onClick={()=>{
 
     
     
 
-    if(mystatuuu==="•online"){
+    if(mystatuuu==="•Online"){
 
            
     setstatus("o Offline")}
-    else{setstatus("•online")}
+    else{setstatus("•Online")}
 
 }}>Toggle Status</button>
 
 
-<button onClick={()=>{
+<button  className="Cl_inf2"   onClick={()=>{
 
 setlikes(likes+1);
 
@@ -58,7 +57,7 @@ setlikes(likes+1);
 }}>❤️Like{likes}</button>
 
 
-<button onClick={()=>{
+<button   className="CL_inf3"  onClick={()=>{
 
 
     console.log("bio");
